@@ -9,6 +9,6 @@ The site is now being built on Wordpress. The Site wide email configured to ezop
 
 
 ### Thirdparty Integration:
-Brevo - is integrated for email/SMTP and form submission
-
-Google reCaptcha is configured. 
+* Brevo - is integrated for email/SMTP and form submission
+* Google reCaptcha is configured. 
+* WP mail SMTP
