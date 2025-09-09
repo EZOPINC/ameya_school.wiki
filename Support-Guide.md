@@ -1,9 +1,7 @@
 Welcome to the ameya_school wiki!
 
 ### Intro:
-The site is now being built on Wordpress. 
-Site wide email configured to ezoperationinc@gmail.com
-The site is now hosted on the bluehost cloud1 server.
+The site is now being built on Wordpress. The Site wide email configured to ezoperationinc@gmail.com and now hosted on the bluehost cloud1 server.
 
 ### Plugins used:
 * yoast SEO
