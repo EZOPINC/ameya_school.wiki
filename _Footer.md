@@ -1,1 +1,1 @@
-@copyright { year } Ameya School of Dance
+@copyright 2025. Ameya School of Dance
